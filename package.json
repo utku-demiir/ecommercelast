@@ -1,0 +1,31 @@
+{
+  "name": "e-commerce-vuetify",
+  "version": "1.0.0",
+  "description": "Vuetify ile modern e-ticaret sitesi",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "lucide-vue-next": "^0.461.0",
+    "@reduxjs/toolkit": "^2.0.1",
+    "redux-logger": "^3.0.6",
+    "axios": "^1.6.2",
+    "js-md5": "^0.8.3",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "vuetify": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "vite": "^5.0.0",
+    "vite-plugin-vuetify": "^2.0.1"
+  }
+}
